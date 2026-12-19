@@ -56,7 +56,7 @@
         <x.github.repo>jdemetra-access</x.github.repo>
 
         <demetra.version>2.2.4</demetra.version>
-        <heylogs.version>0.19.1</heylogs.version>
+        <heylogs.version>0.20.0</heylogs.version>
     </properties>
 
     <dependencyManagement>
